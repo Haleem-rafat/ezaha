@@ -29,13 +29,13 @@ const at = (days, hour = between(8, 20)) =>
 export const t = (en, ar) => ({ __t: true, en, ar });
 
 // hand-picked picsum ids of buildings and streets for the address photos
-const buildings = [1031, 1040, 1048, 1067, 1076, 1078, 142, 214, 274, 405];
+const buildings = [1031, 1048, 1076, 1078, 405, 1065, 221, 299, 308, 214];
 const housePhoto = (n) =>
   `https://picsum.photos/id/${buildings[n % buildings.length]}/800/600`;
 
 export const provider = {
   id: 7,
-  name: "Rawasi Containers",
+  name: t("Rawasi Containers", "مؤسسة رواسي للحاويات"),
   email: "ops@rawasi-containers.sa",
   customerSupportNumber: "+966 11 452 8800",
 };
@@ -239,10 +239,19 @@ plan.forEach(([status, count, [from, to]]) => {
   (status, i) => {
     const order = orders.find((o) => o.status === status && !o.__today);
     order.createdAt = at(0, 8 + i);
+    order.deliveryDate = at(1, 9);
     order.__today = true;
   }
 );
 orders.forEach((o) => delete o.__today);
+
+// number orders in the order they came in, like real auto-increment ids
+orders.sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
+orders.forEach((o, i) => {
+  o.id = 2300 + i;
+  o.requests[0].id = 9000 + i;
+  o.requests[0].orderId = o.id;
+});
 
 export const VAT = 0.15;
 
@@ -277,7 +286,7 @@ export const reviews = orders
   .slice(0, 16)
   .map((order, i) => {
     const [en, ar] = reviewTexts[i % reviewTexts.length];
-    const rate = /late|extra|smaller/.test(en) ? between(2, 3) : between(4, 5);
+    const rate = /late|extra|smaller/.test(en) ? 3 : between(4, 5);
     return { id: 700 + i, rate, review: t(en, ar), order };
   });
 
@@ -302,7 +311,7 @@ export const notifications = [
   note(2, 0, 8, ["Payment received successfully", "The customer paid for the order, schedule the delivery."], ["تم استلام الدفع بنجاح", "قام العميل بالدفع، يرجى جدولة التوصيل."], byStatus("AWAITING_DELIVERY").id, null),
   note(3, -1, 17, ["Early pickup requested", "The customer finished early and asked for a pickup."], ["طلب استلام مبكر", "انتهى العميل مبكراً وطلب استلام الحاوية."], byStatus("EARLY_PICK_UP_REQUEST").id, nameOf(byStatus("EARLY_PICK_UP_REQUEST"))),
   note(4, -1, 12, ["Order canceled by the customer", "The customer canceled the order before payment."], ["تم إلغاء الطلب من العميل", "قام العميل بإلغاء الطلب قبل الدفع."], byStatus("USER_CANCELLED_ORDER").id, nameOf(byStatus("USER_CANCELLED_ORDER"))),
-  note(5, -2, 10, ["Rental period ended", "Today is the final date, pick up the container."], ["انتهت مدة الإيجار", "اليوم هو التاريخ النهائي، يرجى استلام الحاوية."], byStatus("FINAL_DATE_REACHED").id, null),
+  note(5, -2, 10, ["Rental period ended", "The rental reached its final date, pick up the container."], ["انتهت مدة الإيجار", "وصل الإيجار إلى تاريخه النهائي، يرجى استلام الحاوية."], byStatus("FINAL_DATE_REACHED").id, null),
   note(6, -3, 15, ["Deposit sent successfully", `SAR ${deposits[0].depositedAmount.toLocaleString("en")} was transferred to your bank account.`], ["تم إرسال الإيداع بنجاح", "تم تحويل المبلغ إلى حسابك البنكي."], null, null),
   note(7, -4, 11, ["Offer rejected", "The customer rejected your offer."], ["تم رفض العرض", "قام العميل برفض عرضك."], byStatus("USER_REJECTED_OFFER").id, nameOf(byStatus("USER_REJECTED_OFFER"))),
   note(8, -6, 13, ["Order completed successfully", "The container was picked up and the order is closed."], ["تم إكمال الطلب بنجاح", "تم استلام الحاوية وإغلاق الطلب."], byStatus("COMPLETED").id, null),
