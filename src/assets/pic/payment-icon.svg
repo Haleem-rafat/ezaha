@@ -1,0 +1,11 @@
+<svg id="payment_icon" data-name="payment icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <g id="wallet" transform="translate(-0.003 0)">
+    <g id="Group_103" data-name="Group 103" transform="translate(0.003 0)">
+      <g id="Group_102" data-name="Group 102" transform="translate(0 0)">
+        <path id="Path_199" data-name="Path 199" d="M18.46,16.364H15.309a3.636,3.636,0,0,1,0-7.273H18.46a.452.452,0,0,0,.45-.455V7.273a1.807,1.807,0,0,0-1.657-1.8L14.667.91A1.781,1.781,0,0,0,13.578.062a1.754,1.754,0,0,0-1.355.183L3.36,5.455H1.8A1.811,1.811,0,0,0,0,7.273V18.182A1.811,1.811,0,0,0,1.8,20H17.11a1.811,1.811,0,0,0,1.8-1.818V16.818A.452.452,0,0,0,18.46,16.364ZM15.226,3.725l.981,1.73H12.283ZM5.15,5.455l7.527-4.424A.863.863,0,0,1,13.345.94a.884.884,0,0,1,.541.422v0L6.927,5.455Z" transform="translate(-0.003 0)" fill="#fff"/>
+        <path id="Path_200" data-name="Path 200" d="M303.641,234.674h-2.677a2.294,2.294,0,1,0,0,4.589h2.677a1.148,1.148,0,0,0,1.147-1.147v-2.294A1.148,1.148,0,0,0,303.641,234.674Zm-2.677,3.059a.765.765,0,1,1,.765-.765A.766.766,0,0,1,300.964,237.733Z" transform="translate(-285.881 -224.448)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+  <rect id="Rectangle_38" data-name="Rectangle 38" width="20" height="20" transform="translate(0 0)" fill="none"/>
+</svg>

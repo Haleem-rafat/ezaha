@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+@layer base {
+  *:lang(en) {
+    font-family: "Roboto", sans-serif;
+  }
+  *:lang(ar) {
+    font-family: "Cairo", sans-serif;
+  }
+
+  /* input number */
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+body {
+  @apply bg-backgroundGray dark:bg-darkMood-backgroundBlack;
+}
+a {
+  @apply hover:text-current;
+}
+
+/* ///////////////////animate//////////////////////////// */
+.animate-in {
+  animation: fade-in 350ms ease-in-out forwards;
+}
+
+.animate-out {
+  animation: fade-out 400ms ease-in-out forwards;
+}
+
+.scale-in {
+  animation: scale-in 250ms ease-in-out forwards;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.98) /* translateY(10px) */;
+  }
+}
+/* /////////////////////////////////////////////// */
+/* checkbox  */
+.ui.checkbox input.hidden + label {
+  @apply text-white text-sm font-normal;
+}
+/* //////////////////////////// */
+/* center input y  */
+.edit_center-login {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+/* //////////////////////////// */
+/* edit-For-account-tab */
+.edit-For-account-tab .ui.secondary.pointing.menu .item {
+  @apply text-textGray2 text-xl font-normal p-0.5 ltr:mr-12 rtl:ml-12 border-none;
+}
+.edit-For-account-tab .ui.secondary.pointing.menu .item {
+  @apply hover:text-textGray2 p-0.5 border-none;
+}
+.edit-For-account-tab .ui.secondary.pointing.menu .active.item:lang(en) {
+  border-bottom: 2px solid;
+  border-image: linear-gradient(to right, #c72d2d 50%, #f7f7f7 50%) 5;
+}
+.edit-For-account-tab .ui.secondary.pointing.menu .active.item:lang(ar) {
+  border-bottom: 2px solid;
+  border-image: linear-gradient(to left, #c72d2d 50%, #f7f7f7 50%) 5;
+}
+.edit-For-account-tab-dark .ui.secondary.pointing.menu .active.item:lang(en) {
+  border-bottom: 2px solid;
+  border-image: linear-gradient(to right, #c72d2d 50%, #18191a 50%) 5;
+}
+.edit-For-account-tab-dark .ui.secondary.pointing.menu .active.item:lang(ar) {
+  border-bottom: 2px solid;
+  border-image: linear-gradient(to left, #c72d2d 50%, #18191a 50%) 5;
+}
+.edit-For-account-tab .ui.secondary.pointing.menu {
+  @apply border-none p-0.5;
+}
+/* //////////////////////////// */
+/* center-avatar-account */
+.center-avatar-account {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%);
+}
+/* //////////////////////////// */
+/*----------------------- edit_for_Paginatio--------------------------- */
+.edit_for_Pagination > .ui.secondary.menu .item {
+  @apply text-center text-[#444444]  hover:bg-[#FAAF190F] hover:bg-buttonYllow  hover:rounded-3xl hover:flex justify-center !important;
+}
+.edit_for_Pagination > .ui.secondary.menu .active.item {
+  @apply text-center text-[#444444] flex justify-center !important;
+}
+.edit_for_Pagination > .ui.menu .active.item {
+  @apply bg-[#FAAF190F] dark:bg-buttonYllow  rounded-3xl !important;
+}
+/* ///////////////////////////////////////////////////////////////////// */
+/*----------------------- edit-For-order-tabs ---------------------------*/
+.edit-For-order-tabs .ui.secondary.pointing.menu {
+  @apply sm:border-greenOrder  border-backgroundGray !important;
+}
+.edit-For-order-tabs .ui.secondary.pointing.menu .item {
+  @apply gap-x-5 py-2 px-6 font-normal text-base text-textGray1 !important;
+}
+.edit-For-order-tabs .ui.secondary.pointing.menu .active.item {
+  @apply sm:border-none border-greenOrder dark:border-darkMood-greenBlack bg-greenOrder dark:bg-darkMood-greenBlack sm:rounded-t-xl rounded-xl sm:rounded-none  font-normal text-base py-2  px-6 text-white dark:text-darkMood-backgroundBlack !important;
+}
+/* ///////////////////////////table footer////////////////////////////////////////// */
+.ui.table tfoot th {
+  @apply bg-white dark:bg-darkMood-whitBlack rounded-b-xl border-none  !important;
+}
+/* ///////////////////////////////////////////////////////////////////// */
+/* ///////////////////////////////   search   ////////////////////////////////////// */
+.ui.labeled.input:not([class*="corner labeled"]) .label:first-child {
+  @apply bg-white dark:bg-zinc-700 border-none shadow-md rounded-2xl w-fit font-normal dark:text-darkMood-textWhitDark !important;
+}
+.ui.labeled.input:not([class*="corner labeled"]) .label:first-child + input {
+  @apply bg-white dark:bg-zinc-700 border-none shadow-md rounded-2xl lg:w-[30rem] md:w-[20rem] sm:w-auto  h-11 ltr:font-serifEN rtl:font-serifAR  dark:text-darkMood-textWhitDark !important;
+}
+.ui.input {
+  @apply gap-x-3 dark:text-darkMood-textWhitDark !important;
+}
+.ui.dropdown .menu {
+  @apply rounded-xl mt-2 dark:bg-zinc-700 dark:text-darkMood-textWhitDark !important;
+}
+/* ////////////////////////  dropdown  filter  ///////////////////////////////////////////// */
+.ui.selection.dropdown {
+  @apply outline-none  border-transparent  border-none border-b-0  shadow-md dark:bg-zinc-700 dark:text-darkMood-textWhitDark   !important;
+}
+.ui.selection.active.dropdown:hover {
+  @apply outline-none border-none border-transparent  border-b-0 dark:bg-zinc-700 dark:text-darkMood-textWhitDark !important;
+}
+.ui.selection.active.dropdown {
+  @apply outline-none border-none  border-transparent  border-b-0  dark:bg-zinc-700 dark:text-darkMood-textWhitDark !important;
+}
+.ui.active.selection.dropdown {
+  @apply rounded-xl  !important;
+}
+.ui.selection.dropdown .menu {
+  @apply outline-none border-none  border-transparent  rounded-xl mt-1 w-20 dark:bg-zinc-700 dark:text-darkMood-textWhitDark !important;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* //////////////////////webkit-calendar-picker-indicator/////////////////////////////////////////////// */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  background-image: url("../src/assets/pic/Calender-icon.svg");
+  width: 24px;
+  height: 24px;
+}
+/* /////////////////////////////////////checkbox////////////////////////////////////////////////////////////// */
+.ui.checkbox .box:before,
+.ui.checkbox label:before {
+  @apply bg-maincolor hover:bg-transparent active:bg-transparent focus:bg-transparent text-white rounded-md !important;
+}
+.ui.checkbox input:checked ~ .box:after,
+.ui.checkbox input:checked ~ label:after {
+  @apply text-white;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////// */

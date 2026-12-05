@@ -1,0 +1,15 @@
+<svg id="orders_icon" data-name="orders icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <g id="shopping-list" transform="translate(-61.5)">
+    <g id="Group_105" data-name="Group 105" transform="translate(67.663)">
+      <g id="Group_104" data-name="Group 104" transform="translate(0)">
+        <path id="Path_201" data-name="Path 201" d="M166.716,1.221H165.39a1.832,1.832,0,0,0-3.454,0h-1.325a.611.611,0,0,0-.611.611V4.274a.611.611,0,0,0,.611.611h6.105a.611.611,0,0,0,.611-.611V1.832A.611.611,0,0,0,166.716,1.221Z" transform="translate(-160)" fill="#fff"/>
+      </g>
+    </g>
+    <g id="Group_107" data-name="Group 107" transform="translate(64 2.442)">
+      <g id="Group_106" data-name="Group 106" transform="translate(0)">
+        <path id="Path_202" data-name="Path 202" d="M77.431,64H76.21v1.832a1.834,1.834,0,0,1-1.832,1.832H68.274a1.834,1.834,0,0,1-1.832-1.832V64H65.221A1.223,1.223,0,0,0,64,65.221V79.873a1.208,1.208,0,0,0,1.221,1.221h12.21a1.208,1.208,0,0,0,1.221-1.221V65.221A1.208,1.208,0,0,0,77.431,64ZM71.148,74.811l-2.442,2.442a.613.613,0,0,1-.864,0L66.62,76.032a.61.61,0,0,1,.863-.863l.79.789,2.01-2.01a.611.611,0,0,1,.864.863Zm0-4.884-2.442,2.442a.613.613,0,0,1-.864,0L66.62,71.148a.61.61,0,0,1,.863-.863l.79.789,2.01-2.01a.611.611,0,0,1,.864.863ZM75.6,76.21H73.158a.611.611,0,1,1,0-1.221H75.6a.611.611,0,1,1,0,1.221Zm0-4.884H73.158a.611.611,0,1,1,0-1.221H75.6a.611.611,0,1,1,0,1.221Z" transform="translate(-64 -64)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+  <rect id="Rectangle_39" data-name="Rectangle 39" width="20" height="20" fill="none"/>
+</svg>

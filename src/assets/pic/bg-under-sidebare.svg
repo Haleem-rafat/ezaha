@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288" height="288" viewBox="0 0 288 288">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.557" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#10844a"/>
+      <stop offset="1" stop-color="#00a653"/>
+    </radialGradient>
+  </defs>
+  <path id="Path_245" data-name="Path 245" d="M144,0A144,144,0,1,1,0,144,144,144,0,0,1,144,0Z" fill="url(#radial-gradient)"/>
+</svg>

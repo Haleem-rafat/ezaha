@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128.536" height="100.849" viewBox="0 0 128.536 100.849">
+  <g id="Group_432" data-name="Group 432" transform="translate(-11454.03 -5432.393)">
+    <g id="notification" transform="translate(11471.785 5435.799)">
+      <path id="Path_195" data-name="Path 195" d="M205.33,478.819A19.725,19.725,0,0,0,223.379,467h-36.1A19.724,19.724,0,0,0,205.33,478.819Z" transform="translate(-157.44 -383.362)" fill="#efefef"/>
+      <path id="Path_196" data-name="Path 196" d="M99.894,42.969v-5.7c0-12.1-8.414-22.364-19.943-25.714V7.8a8.167,8.167,0,0,0-16.317,0v3.757C52.1,14.909,43.69,25.168,43.69,37.272v5.7A39.9,39.9,0,0,1,31.756,71.358a2.516,2.516,0,0,0-.539,2.82,2.725,2.725,0,0,0,2.5,1.58h76.147a2.725,2.725,0,0,0,2.5-1.58,2.516,2.516,0,0,0-.538-2.82A39.9,39.9,0,0,1,99.894,42.969ZM74.511,10.528c-.9-.083-1.8-.126-2.72-.126s-1.824.044-2.72.126V7.8a2.722,2.722,0,0,1,5.439,0Z" transform="translate(-23.902)" fill="#efefef"/>
+      <path id="Path_197" data-name="Path 197" d="M405.647,94.448a3.94,3.94,0,0,0,7.88,0,58.71,58.71,0,0,0-17.309-41.788,3.94,3.94,0,0,0-5.572,5.572,50.882,50.882,0,0,1,15,36.216Z" transform="translate(-317.747 -46.282)" fill="#efefef"/>
+      <path id="Path_198" data-name="Path 198" d="M34.94,98.389a3.94,3.94,0,0,0,3.94-3.94,50.883,50.883,0,0,1,15-36.216,3.94,3.94,0,0,0-5.572-5.572A58.709,58.709,0,0,0,31,94.449,3.94,3.94,0,0,0,34.94,98.389Z" transform="translate(-31 -46.283)" fill="#efefef"/>
+    </g>
+    <g id="Group_431" data-name="Group 431" transform="translate(11455.548 5434.379)">
+      <line id="Line_11" data-name="Line 11" x1="123.298" y2="94.235" transform="translate(0 0)" fill="none" stroke="#efefef" stroke-width="5"/>
+      <line id="Line_12" data-name="Line 12" x1="123.298" y2="94.235" transform="translate(2.202 2.642)" fill="none" stroke="#f7f7f7" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
