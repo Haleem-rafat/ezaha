@@ -1,5 +1,5 @@
 import React from "react";
-import { Switch, Route } from "react-router-dom";
+import { Switch, Route, Redirect } from "react-router-dom";
 import Navbare from "../component/common/nav-bare/nav-bare";
 import Sidebare from "../component/common/Side-bare/side-bare";
 import Account from "../pages/app/account/account";
@@ -66,6 +66,7 @@ const AppLayouts = () => {
             component={Vieworder}
           />
           <Route path={routes.Dashboard.orders.base} component={Orders} />
+          <Redirect to={routes.Dashboard.containers.base} />
         </Switch>
       </div>
     </div>
