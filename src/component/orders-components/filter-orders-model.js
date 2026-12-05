@@ -41,7 +41,7 @@ function Filterordersmodel({
       return lang === "en" ? "30 yards " : " ٣٠ ياردة  ";
     }
   };
-  const SizeFilter = window.localStorage.getItem("SizeFilter").split(",");
+  const SizeFilter = (window.localStorage.getItem("SizeFilter") || "").split(",");
   const allValue = SizeFilter.map((e) => {
     return {
       name: transletContainerSiz(e),
