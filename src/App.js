@@ -1,4 +1,4 @@
-import { Route, Switch } from "react-router-dom";
+import { Redirect, Route, Switch } from "react-router-dom";
 import routes from "./routes";
 import AuthLayout from "./layouts/Auth-Layouts";
 import AppLayouts from "./layouts/App-Layouts";
@@ -35,6 +35,7 @@ function App() {
           path={routes.ediPersonalInfo.default}
           component={Editpersonalinfolayouts}
         />
+        <Redirect to={routes.Dashboard.containers.base} />
       </Switch>
       <ToastContainer
         position="top-center"
