@@ -16,7 +16,7 @@ import useAxios from "../../lib/use-axios";
 import auth from "../../utils/auth";
 import axios from "axios";
 import api from "../../api";
-import { authAxios } from "../../config/axios-config";
+import { authAxios, useMocks } from "../../config/axios-config";
 import Requestaneditmodel from "../../component/Account-components/request-an-edit-model";
 import Timer from "../../component/common/timer/timer";
 import useLocalStorage from "../../lib/use-localstorage";
@@ -134,9 +134,10 @@ const Login = () => {
                     </p>
                   </div>
                   <Formik
+                    // demo build: any credentials work, so prefill them
                     initialValues={{
-                      name: "",
-                      password: "",
+                      name: useMocks ? "rawasi-admin" : "",
+                      password: useMocks ? "demo1234" : "",
                     }}
                     onSubmit={Login}
                     validationSchema={loginSchema}
@@ -171,6 +172,13 @@ const Login = () => {
                               </div>
                             }
                           />
+                          {useMocks && (
+                            <p className="text-white/80 text-sm px-12 pt-3">
+                              {lang === "en"
+                                ? "Demo mode: press log in, any name and password work."
+                                : "وضع العرض: اضغط تسجيل الدخول، أي اسم وكلمة مرور تعمل."}
+                            </p>
+                          )}
                           <p className="text-red-500 px-12 pt-2 ">
                             {lang === "en"
                               ? error?.message?.en
