@@ -10,14 +10,15 @@ const msg = (en, ar) => ({ en, ar });
 // ---- auth -----------------------------------------------------------------
 // The app decodes the access token to read `exp`, so hand out real-looking
 // (unsigned) JWTs.
+// utf-8 safe, the name can be Arabic
 const b64 = (obj) =>
-  btoa(JSON.stringify(obj)).replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_");
+  btoa(unescape(encodeURIComponent(JSON.stringify(obj)))).replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_");
 
 function makeToken(ttlSeconds) {
   const now = Math.floor(Date.now() / 1000);
   const payload = {
     sub: db.provider.id,
-    name: db.provider.name,
+    name: db.provider.name.en || db.provider.name,
     role: "PROVIDER",
     iat: now,
     exp: now + ttlSeconds,
@@ -138,7 +139,8 @@ function ratingSummary() {
   const average = total
     ? Math.round((db.reviews.reduce((sum, r) => sum + r.rate, 0) / total) * 10) / 10
     : 0;
-  const pct = (n) => `${total ? Math.round((n / total) * 100) : 0}%`;
+  // the card adds the % sign itself
+  const pct = (n) => (total ? Math.round((n / total) * 100) : 0);
   return {
     averageRating: average,
     positiveSection: { numberOfReviews: positive, percentage: pct(positive), color: "green", dir: "up" },
